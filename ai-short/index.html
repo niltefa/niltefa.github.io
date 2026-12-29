@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI short · Nil Farré</title>
+<meta property="og:title" content="AI short · Nil Farré">
+<meta property="og:image" content="https://niltefa.github.io/ai-short/poster.jpg">
+<style>html,body{margin:0;height:100%;background:#000;overflow:hidden}video{position:fixed;inset:0;width:100vw;height:100vh;height:100dvh;object-fit:contain;background:#000}</style>
+</head>
+<body>
+<video id="v" poster="poster.jpg" controls autoplay playsinline preload="auto"><source src="ai-short-1080.mp4" type="video/mp4"></video>
+<script>
+// it fills the window and starts by itself; if the browser does not allow sound yet, it waits with the play button
+const v = document.getElementById("v"); v.play().catch(() => {});
+v.addEventListener("dblclick", () => document.fullscreenElement ? document.exitFullscreen() : v.requestFullscreen?.());
+</script>
+</body>
+</html>
